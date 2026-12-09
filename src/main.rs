@@ -1,3 +1,4 @@
+//game
 use std::sync::Arc;
 use winit::{
     application::ApplicationHandler,
@@ -5,7 +6,6 @@ use winit::{
     event_loop::{ActiveEventLoop, ControlFlow, EventLoop},
     window::{Window, WindowId},
 };
-
 struct Gfx {
     surface: wgpu::Surface<'static>,
     device: wgpu::Device,
